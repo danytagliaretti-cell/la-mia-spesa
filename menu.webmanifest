@@ -1,0 +1,1 @@
+{"name":"Il mio menù","short_name":"Il mio menù","id":"./?menu","start_url":"./?menu","scope":"./","display":"standalone","theme_color":"#144c3e","background_color":"#faf7ef","icons":[{"src":"menu-icon.svg","sizes":"any","type":"image/svg+xml"}]}
